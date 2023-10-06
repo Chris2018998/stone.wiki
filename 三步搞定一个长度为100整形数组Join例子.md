@@ -1,4 +1,4 @@
-**第一步： 编写任务实现**，如下代码
+**第一步： 编写任务实现**
 
 ```java 
 public class ArraySumComputeTask implements BeeTask<Integer> {
